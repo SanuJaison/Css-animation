@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
+    <style>
+      body {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #0f0f0f;
+      }
+      .div1 {
+        width: 800px;
+        height: 600px;
+        box-shadow: 0px 0px 15px 2px rgba(127, 206, 216, 0.96);
+        border-radius: 15px;
+        margin-top: 80px;
+      }
+      .div2 {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        position: relative;
+
+        background: radial-gradient(circle at 30% 30%, #ff6b6b, #b30000);
+
+        box-shadow:
+          inset -6px -6px 10px rgba(0, 0, 0, 0.5),
+          inset 6px 6px 10px rgba(255, 255, 255, 0.4),
+          5px 5px 10px rgba(0, 0, 0, 0.5);
+        animation-name: ball;
+        left: 42%;
+        animation-duration: 5s;
+        animation-iteration-count: infinite;
+        animation-timing-function: linear;
+      }
+      @keyframes ball {
+        0% {
+          top: 0;
+          left: 350px;
+          background: radial-gradient(
+            circle at 30% 30%,
+            #ff6b6b,
+            #b30000
+          );
+        }
+        24.9% {
+          background: radial-gradient(circle at 30% 30%, #ff6b6b, #b30000);
+        }
+        25% {
+          top: 250px;
+          left: 0;
+          background: radial-gradient(circle at 30% 30%, #6b95ff, #0046b3);
+        }
+        49.9% {
+          background: radial-gradient(circle at 30% 30%, #6b95ff, #0046b3);
+        }
+        50% {
+          top: 500px;
+          left: 350px;
+          background: radial-gradient(circle at 30% 30%, #ff6bf5, #b3005a);
+        }
+        74.9% {
+          background: radial-gradient(circle at 30% 30%, #ff6bf5, #b3005a);
+        }
+        75% {
+          top: 250px;
+          left: 700px;
+          background: radial-gradient(circle at 30% 30%, #77ff6b, #09b300);
+        }
+        99.9% {
+          background: radial-gradient(circle at 30% 30%, #77ff6b, #09b300);
+        }
+        100% {
+          top: 0;
+          left: 350px;
+          background: radial-gradient(circle at 30% 30%, #ff6b6b, #b30000);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="div1">
+      <div class="div2"></div>
+    </div>
+  </body>
+</html>
